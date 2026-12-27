@@ -42,12 +42,27 @@ Currently, I'm focused on becoming a stronger **GenAI & Backend Engineer** by de
 
 ---
 
+## 🏆 A Few Things I've Done
+
+<div align="center">
+
+| 🏅 Achievement                                  | 🎯 |
+| :---------------------------------------------- | :-: |
+| **2nd Place — Hacktober (An AI Hackathon)**     | 🥈 |
+| **3rd Place — SIH Internal Hackathon**          | 🥉 |
+| **Built & Deployed Real-World AI Applications** | 🚀 |
+| **Consistent in DSA & Problem Solving**         | 🧠 |
+
+</div>
+
+---
+
 ## ⚡ My Tech Universe
 
 ### 💻 Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py&theme=dark" />
   &nbsp;
   <img src="https://img.shields.io/badge/SQL-0f172a?style=for-the-badge&logo=databricks&logoColor=38bdf8" alt="SQL" />
 </p>
@@ -59,6 +74,18 @@ Currently, I'm focused on becoming a stronger **GenAI & Backend Engineer** by de
   <img src="https://img.shields.io/badge/LangChain-0f172a?style=for-the-badge&logo=langchain&logoColor=38bdf8" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-0f172a?style=for-the-badge&logo=langchain&logoColor=a855f7" alt="LangGraph" />
   <img src="https://img.shields.io/badge/RAG-0f172a?style=for-the-badge&logo=elasticstack&logoColor=06b6d4" alt="RAG" />
+</p>
+
+### 📊 AI / ML & Data Science
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="55" alt="NumPy"/>
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="55" alt="Pandas"/>
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="55" alt="Matplotlib"/>
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="55" alt="Scikit-learn"/>
 </p>
 
 ### ⚙️ Backend & UI
