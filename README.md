@@ -38,7 +38,7 @@
 
 I enjoy working at the intersection of **Generative AI + Software Engineering** — from designing RAG pipelines and multi-agent workflows to building FastAPI backends and deploying complete applications.
 
-Currently, I'm focused on becoming a stronger **GenAI & Backend Engineer** by deepening my fundamentals, shipping real-world AI tools, and solving challenging engineering problems.
+Currently, I'm focused on becoming a stronger **GenAI & Python developer** by deepening my fundamentals, shipping real-world AI tools, and solving challenging engineering problems.
 
 ---
 
