@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm **Sandeep Kumar**
 
-### `AI / GenAI Developer` · `Python Developer` · `Backend Engineer`
+### `AI / GenAI Developer` · `Python Developer` · `Problem Solver`
 
 *I don't just learn technologies — I build real-world AI products with them.*
 
