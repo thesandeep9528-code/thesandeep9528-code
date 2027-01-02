@@ -88,7 +88,7 @@ Currently, I'm focused on becoming a stronger **GenAI & Python developer** by de
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="55" alt="Matplotlib"/>
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikit-learn-original.svg" width="55" alt="Scikit-learn"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="55" alt="Scikit-learn"/>
 </p>
 
 ### ⚙️ Backend & UI
