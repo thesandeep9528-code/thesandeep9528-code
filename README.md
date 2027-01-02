@@ -11,6 +11,9 @@
 <a href="https://www.linkedin.com/in/sandeep-kumar-488581423">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+<a href="https://sandeepkumar-phi.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 <a href="https://github.com/thesandeep9528-code">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
@@ -38,7 +41,7 @@
 
 I enjoy working at the intersection of **Generative AI + Software Engineering** — from designing RAG pipelines and multi-agent workflows to building FastAPI backends and deploying complete applications.
 
-Currently, I'm focused on becoming a stronger **GenAI & Python development** by deepening my fundamentals, shipping real-world AI tools, and solving challenging engineering problems.
+Currently, I'm focused on becoming a stronger **GenAI & Python developer** by deepening my fundamentals, shipping real-world AI tools, and solving challenging engineering problems.
 
 ---
 
@@ -85,7 +88,7 @@ Currently, I'm focused on becoming a stronger **GenAI & Python development** by 
   &nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="55" alt="Matplotlib"/>
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="55" alt="Scikit-learn"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikit-learn-original.svg" width="55" alt="Scikit-learn"/>
 </p>
 
 ### ⚙️ Backend & UI
@@ -201,6 +204,30 @@ An intelligent interview preparation platform that conducts realistic technical 
 <img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://github.com/thesandeep9528-code/MockSarthi">
+<img src="https://img.shields.io/badge/GitHub%20Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</div>
+
+---
+
+### 🔬 ResearchMind — Multi-Agent Research System
+
+> **Turns a research topic into a structured report through a coordinated AI workflow**
+
+ResearchMind uses specialized agents to search the web, read a selected page, write a report, and critique the result. Built with Python, Streamlit, LangChain, OpenAI, and Tavily.
+
+**What it does**
+
+* 🔎 Searches the web for relevant sources
+* 📄 Extracts useful content from a selected page
+* 📝 Generates a structured report with findings and source URLs
+* 🧐 Adds critic feedback and lets you download the report as Markdown
+
+<div>
+<a href="https://multiagent-system-2setzdljwdr2x4ggkjgg9j.streamlit.app/">
+<img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</a>
+<a href="https://github.com/thesandeep9528-code/Multiagent-system">
 <img src="https://img.shields.io/badge/GitHub%20Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </div>
